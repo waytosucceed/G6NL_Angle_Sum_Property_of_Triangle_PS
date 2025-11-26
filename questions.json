@@ -1,0 +1,232 @@
+{
+  "heading": "Angle Sum Property of a Triangle",
+  "topics": [
+    {
+        "heading": "Angle Sum Property of a Triangle",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of these angle sets can make a triangle?"],
+    "options": [
+      { "text": "90°, 40°, 50°" },
+      { "text": "80°, 70°, 40°" },
+      { "text": "100°, 60°, 30°" },
+      { "text": "90°, 60°, 40°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Select the set of angles that can form a triangle:"],
+    "options": [
+      { "text": "45°, 45°, 90°" },
+      { "text": "60°, 80°, 50°" },
+      { "text": "120°, 30°, 20°" },
+      { "text": "100°, 50°, 40°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["In a triangle, one angle is three times another and the third is 60°. Find the smallest angle."],
+    "options": [
+      { "text": "20°" },
+      { "text": "25°" },
+      { "text": "30°" },
+      { "text": "40°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["A triangular garden bed has a right angle. If one of the remaining angles is 45°, what is the other angle?"],
+    "options": [
+      { "text": "45°" },
+      { "text": "55°" },
+      { "text": "50°" },
+      { "text": "60°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Liam is making a triangular window. The largest angle is a right angle and one small angle is 30°. What is the other small angle?"],
+    "options": [
+      { "text": "50°" },
+      { "text": "60°" },
+      { "text": "55°" },
+      { "text": "45°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["In a triangle, one angle is four times another, and the third angle is 20°. Find all three angles."],
+    "options": [
+      { "text": "30°, 128°, 20°" },
+      { "text": "32°, 128°, 20°" },
+      { "text": "25°, 100°, 55°" },
+      { "text": "40°, 120°, 20°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["One angle of a triangle is twice another, and the third angle is 60°. Find the smallest angle."],
+    "options": [
+      { "text": "30°" },
+      { "text": "35°" },
+      { "text": "45°" },
+      { "text": "40°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["In a triangle, the largest angle is three times the smallest angle. The third angle is 20°. Find all three angles."],
+    "options": [
+      { "text": "30°, 20°, 130°" },
+      { "text": "40°, 20°, 120°" },
+      { "text": "35°, 25°, 120°" },
+      { "text": "25°, 30°, 125°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["One angle is twice another, and the third angle is 40° more than the smallest. Find all three angles."],
+    "options": [
+      { "text": "30°, 60°, 70°" },
+      { "text": "40°, 80°, 80°" },
+      { "text": "35°, 70°, 75°" },
+      { "text": "25°, 50°, 65°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["In a triangle, one angle is four times another, and the third angle is 20°. Find the smallest angle."],
+    "options": [
+      { "text": "30°" },
+      { "text": "32°" },
+      { "text": "35°" },
+      { "text": "40°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Can a triangle have two right angles?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Only in special cases" },
+      { "text": "Only if it is equilateral" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["If a triangle has one right angle and one acute angle, the third angle must be:"],
+    "options": [
+      { "text": "Acute" },
+      { "text": "Obtuse" },
+      { "text": "Right" },
+      { "text": "Reflex" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["If one angle of a triangle is obtuse, what can you say about the other two angles?"],
+    "options": [
+      { "text": "Both acute" },
+      { "text": "One obtuse, one acute" },
+      { "text": "Both right" },
+      { "text": "One right, one acute" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Can all three angles of a triangle be obtuse?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Sometimes" },
+      { "text": "Only if it is large" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["In a triangle, two angles are in the ratio 3 : 4, and the third angle measures 68°. Find the largest angle."],
+    "options": [
+      { "text": "60°" },
+      { "text": "64°" },
+      { "text": "70°" },
+      { "text": "74°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["The ratio of two angles of a triangle is 4 : 5, and the third angle is 45°. Find the largest angle."],
+    "options": [
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "75°" },
+      { "text": "80°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A student says, 'A triangle can have one right angle and one obtuse angle.' Is this true?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Only sometimes" },
+      { "text": "If it is large enough" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["In a triangle, two angles measure 50° each. What is the third angle?"],
+    "options": [
+      { "text": "50°" },
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "80°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": ["In a triangle, one angle is 2x+10°, the second angle is 3x−5°, and the third angle is 3x+15°. What is the value of x?"],
+    "options": [
+      { "text": "15°" },
+      { "text": "10°" },
+      { "text": "25°" },
+      { "text": "20°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["A student claims, “If I increase one angle of a triangle by 20°, the triangle will still exist if the other two angles remain the same.” Is this possible?"],
+    "options": [
+      { "text": "Yes, always" },
+      { "text": "No, never" },
+      { "text": "Only if one angle is a right angle" },
+      { "text": "Only if the triangle is equilateral" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
